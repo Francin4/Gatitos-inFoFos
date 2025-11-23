@@ -1,0 +1,338 @@
+[
+  {
+    "url_imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Maine_Coon_female.jpg/1200px-Maine_Coon_female.jpg",
+    "nome_da_raca": "Maine Coon",
+    "descricao": "Originário do estado do Maine, nos EUA, é uma das maiores raças de gatos domésticos. Conhecido como o \"gigante gentil\", possui pelagem densa e longa, cauda espessa e um temperamento extremamente dócil e brincalhão. É um excelente caçador e se adapta bem a famílias.",
+    "tempo_de_vida": "12 a 15 anos",
+    "link_oficial": "https://cfa.org/maine-coon-cat/",
+    "tags": [
+      "pelo longo",
+      "gigante",
+      "popular",
+      "norte-americano",
+      "dócil"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNte65zpLj8m7Wk3Aq4ZV-OshWZ1YQd94wk4APL-lSKse7AsSOZM2Rt6kbqBZizedrMfMBFOZ5WIhwHG6Q0lxHhuPMsmgIZy5RX3CKtAk&s=10",
+    "nome_da_raca": "Siamês",
+    "descricao": "Uma das raças mais antigas e reconhecíveis, originária da Tailândia (antigo Sião). Caracteriza-se por seu corpo esguio, olhos azuis amendoados e o padrão de cor 'point' (pontas escuras nas extremidades). São vocais, inteligentes e muito apegados aos seus donos.",
+    "tempo_de_vida": "12 a 15 anos",
+    "link_oficial": "https://cfa.org/siamese-cat/",
+    "tags": [
+      "oriental",
+      "vocal",
+      "pelo curto",
+      "antiga",
+      "inteligente"
+    ]
+  },
+  {
+    "url_imagem": "https://www.whiskas.com.br/cdn-cgi/image/format=auto,q=90/sites/g/files/fnmzdf2156/files/2024-10/gato-persa-branco.jpg",
+    "nome_da_raca": "Persa",
+    "descricao": "Conhecido por sua face achatada (braquicefalia) e pelagem longa e exuberante. Originário do Irã (antiga Pérsia), é uma raça calma, tranquila e que se adapta bem a ambientes internos. Requer cuidados diários com a pelagem.",
+    "tempo_de_vida": "10 a 15 anos",
+    "link_oficial": "https://cfa.org/persian-cat/",
+    "tags": [
+      "pelo longo",
+      "plácido",
+      "popular",
+      "antiga",
+      "manutenção alta"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJRDEfJesrCQ1sy8-aOGyikRx2I6aGUF25L-lFyBEkTUoCNqljUxgy8NxnkKI3zCn2lfaeh94WogZAUVyZGtoBiY7kX0y339lS63l_EVE&s=10",
+    "nome_da_raca": "Sphynx",
+    "descricao": "Famoso por sua aparência sem pelos, embora possua uma fina penugem. Surgiu no Canadá através de uma mutação natural. São extremamente carinhosos, extrovertidos e necessitam de proteção contra o frio e o sol, além de banhos regulares para remover a oleosidade da pele.",
+    "tempo_de_vida": "12 a 14 anos",
+    "link_oficial": "https://cfa.org/sphynx/",
+    "tags": [
+      "sem pelo",
+      "moderna",
+      "afetuoso",
+      "canadense",
+      "rara"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkkovaAx62EFdc2bfTVADLCjPy-QdETOtbKXjogRmT-CEHMqWcwh-7u0xVcsCfh3CL6q8rMHU7LPijkpju8WtxrOJ14RrC0mEj86bSYw&s=10",
+    "nome_da_raca": "Ragdoll",
+    "descricao": "Criado nos EUA na década de 1960. O nome ('boneca de pano') deriva do seu hábito de relaxar completamente quando segurado. Possui pelagem semilonga, olhos azuis e um temperamento excepcionalmente calmo e afetuoso, ideal para lares com crianças.",
+    "tempo_de_vida": "12 a 17 anos",
+    "link_oficial": "https://cfa.org/ragdoll/",
+    "tags": [
+      "pelo semilongo",
+      "gigante",
+      "calmo",
+      "moderna",
+      "afetuoso"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpt2-MMbTrFWvCJIxi2gPABC65sURDUh-D4IFn5GLAmmhH485jFlAqMKiyagus-Ry_-kdNqtuSC7HqtB1Kiy2MY5WnXebKEtV_aEvw4A&s=10",
+    "nome_da_raca": "Bengal",
+    "descricao": "Resultado do cruzamento entre um gato doméstico e um Gato Leopardo Asiático. Possui uma pelagem curta e sedosa com um padrão de manchas ou rosetas semelhante a um leopardo. São ativos, curiosos, gostam de água e requerem muita estimulação mental.",
+    "tempo_de_vida": "10 a 16 anos",
+    "link_oficial": "https://cfa.org/bengal/",
+    "tags": [
+      "híbrida",
+      "pelo curto",
+      "atlético",
+      "manchado",
+      "curioso"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS3Nan6Tm1lRdhyTu4J6yff7afsgYTxu54hnoHjTvrvRpKSvBm_22-gFic5-l6kLgmcVqlGGLpHFOTQvH-eYUjierwKgtWqchj1fxDDEg&s=10",
+    "nome_da_raca": "British Shorthair",
+    "descricao": "Originário da Grã-Bretanha, é conhecido por seu corpo robusto, cabeça redonda e pelagem curta, densa e felpuda, frequentemente comparada a um urso de pelúcia. São gatos tranquilos, independentes e se adaptam bem à vida em apartamento.",
+    "tempo_de_vida": "14 a 20 anos",
+    "link_oficial": "https://cfa.org/british-shorthair/",
+    "tags": [
+      "pelo curto",
+      "robusto",
+      "europeu",
+      "independente",
+      "longevo"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVXqBJ_PnlVuvtHku_vkcAPUWmMNOSKz3d17U8lcXELtJyW4QLKppB4Fp2O4Jz1GnJpuzyj8WrNhRlvJWggzw72affNgqARc3hIi1EvLI&s=10",
+    "nome_da_raca": "Scottish Fold",
+    "descricao": "Caracterizado por suas orelhas dobradas para a frente e para baixo, resultado de uma mutação genética que surgiu na Escócia. São gatos de temperamento doce, calmos e que gostam da companhia humana, mas a criação é controversa devido aos problemas articulares associados à mutação.",
+    "tempo_de_vida": "11 a 15 anos",
+    "link_oficial": "https://cfa.org/scottish-fold/",
+    "tags": [
+      "orelhas dobradas",
+      "escocês",
+      "doce",
+      "mutação",
+      "controversa"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_2G2ALwTk3GqXxMGAvnx1vncNYnR_r6uWfiFwUxNOYl6_ME-9YbUJLVjEoGBhTxnKN9amOjfThZ35ikzgXpBIcb9uxaSEvRbMzWpjM0s&s=10",
+    "nome_da_raca": "Abissínio",
+    "descricao": "Considerada uma das raças mais antigas, com possível origem no Egito ou Etiópia (Abissínia). Possui uma aparência real, corpo elegante e pelagem ticking (cada fio de pelo tem múltiplas faixas de cor). É extremamente ativo, curioso e brincalhão.",
+    "tempo_de_vida": "9 a 15 anos",
+    "link_oficial": "https://cfa.org/abyssinian/",
+    "tags": [
+      "antiga",
+      "atlético",
+      "pelo curto",
+      "egípcio",
+      "ticking"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY1vvWs2eCM1m4yRL_TTA-Surqxtcsa05CostmMf8Z3yfuHSQy8rKdHp17BjsOWX4C3xltFYvLQFTlmWve8ARUX_jeklCJhuXuG-Uz8AU&s=10",
+    "nome_da_raca": "Norwegian Forest Cat",
+    "descricao": "Um gato natural da Noruega, adaptado ao clima frio. Possui pelagem dupla, longa e impermeável, e uma juba proeminente. É grande, forte, e tem um temperamento tranquilo, sendo um escalador e caçador nato.",
+    "tempo_de_vida": "14 a 16 anos",
+    "link_oficial": "https://cfa.org/norwegian-forest-cat/",
+    "tags": [
+      "pelo longo",
+      "escandinavo",
+      "natural",
+      "gigante",
+      "escalador"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEXH7LRZVOudhqpT5q0v912cvaIQ-H2HwxgKyp41YFXhFaUoz4wQ7_gPh9Sp1wdPiJLFEUUcIMXySf1H9YKsvS4tC43AeELwCxvQex4PY&s=10",
+    "nome_da_raca": "Birmanês",
+    "descricao": "Conhecido como o \"Gato Sagrado da Birmânia\". Possui pelagem semilonga, patas brancas simétricas (luvas) e olhos azuis profundos. É um gato de temperamento calmo, sociável e que adora interagir com humanos.",
+    "tempo_de_vida": "12 a 16 anos",
+    "link_oficial": "https://cfa.org/birman/",
+    "tags": [
+      "pelo semilongo",
+      "asiático",
+      "sagrado",
+      "point",
+      "sociável"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIOdZaJDGt6Ht3zJcv7edFPSn8eHYMaI9bbazvFXYApUspWgVACX9zQL39hfu6_4lffoSG0HBUl4DuChPDJzb9s28r7LRl31642O7JJX4&s=10",
+    "nome_da_raca": "Russian Blue",
+    "descricao": "Originário da Rússia, é notável por sua pelagem dupla e densa de cor azul acinzentada uniforme e olhos verdes brilhantes. São gatos reservados, gentis, e conhecidos por serem bastante silenciosos.",
+    "tempo_de_vida": "15 a 20 anos",
+    "link_oficial": "https://cfa.org/russian-blue/",
+    "tags": [
+      "pelo curto",
+      "russo",
+      "silencioso",
+      "longevo",
+      "elegante"
+    ]
+  },
+  {
+    "url_imagem": "https://www.petlove.com.br/images/breeds/226251/profile/original/oriental-perfil-petlove.jpg?1596138291",
+    "nome_da_raca": "Oriental Shorthair",
+    "descricao": "Desenvolvido a partir do Siamês, compartilha a mesma estrutura corporal elegante, mas pode ter centenas de variações de cor e padrão que não são point. São gatos curiosos, vocais e que exigem muita atenção.",
+    "tempo_de_vida": "10 a 15 anos",
+    "link_oficial": "https://cfa.org/oriental/",
+    "tags": [
+      "pelo curto",
+      "vocal",
+      "esguio",
+      "moderna",
+      "intenso"
+    ]
+  },
+  {
+    "url_imagem": "https://cfa.org/wp-content/uploads/2024/03/DevonRex_history_Chanan.jpg",
+    "nome_da_raca": "Devon Rex",
+    "descricao": "Raça inglesa conhecida por seu pelo cacheado, orelhas grandes de implantação baixa e aparência de duende. A pelagem é extremamente curta e macia. São muito ativos, travessos e adoram brincar e pular.",
+    "tempo_de_vida": "10 a 15 anos",
+    "link_oficial": "https://cfa.org/devon-rex/",
+    "tags": [
+      "cacheado",
+      "pelo curto",
+      "inglês",
+      "travesso",
+      "hipoalergênico (relativo)"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBCaWtG0Z0_fzFmNj11N4HTKVWLL96rhdqNjoxwXe1UIhtfJB1M1mBztsgLQtkhKSil-4eC1XIY13MaKajUtVy_e1MVA046MS_DURqZww&s=10",
+    "nome_da_raca": "Siberiano",
+    "descricao": "Uma raça natural russa com três camadas de pelo, adaptada ao frio extremo. São robustos, grandes e brincalhões. Sua pelagem densa é frequentemente considerada hipoalergênica, embora isso varie entre indivíduos. São carinhosos e quietos.",
+    "tempo_de_vida": "10 a 18 anos",
+    "link_oficial": "https://cfa.org/siberian/",
+    "tags": [
+      "pelo longo",
+      "russo",
+      "natural",
+      "hipoalergênico",
+      "adaptável"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMBnZNTKAwh-Q6N_roc5wQnVi3qUCmJ9winoCnTSm_kG_tEWSHiPyb9MQfvlfa788Cyzo_mnHhcOQThQeLs8GvoivmlyMGqvvK3KkUiw&s=10",
+    "nome_da_raca": "Manx",
+    "descricao": "Originário da Ilha de Man, é famoso por sua característica cauda ausente ou muito curta (rumpie). Isso se deve a uma mutação dominante. São gatos fortes, brincalhões e têm uma personalidade semelhante à de cães, sendo bons caçadores.",
+    "tempo_de_vida": "12 a 16 anos",
+    "link_oficial": "https://cfa.org/manx/",
+    "tags": [
+      "sem cauda",
+      "ilhéu",
+      "mutação",
+      "atlético",
+      "antiga"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE8aVA12oFTCg2eqg56l8iPbfHMGxAmnI8AffOIBLmqbdnbxYX0iRH0UrL7aD85jEDO-OhoLijv4rv1T7XUE2YglEQWKVrEaTlCVn-AA&s=10",
+    "nome_da_raca": "American Curl",
+    "descricao": "Raça americana reconhecida pela característica única de suas orelhas que se curvam para trás, resultado de uma mutação natural. São gatos curiosos, brincalhões e se adaptam bem a novos ambientes. Suas orelhas requerem manuseio cuidadoso.",
+    "tempo_de_vida": "12 a 16 anos",
+    "link_oficial": "https://cfa.org/american-curl/",
+    "tags": [
+      "orelhas curvadas",
+      "mutação",
+      "americana",
+      "adaptável",
+      "jovem"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7cjdsUIpdUEXQqcyjc3bmYE9JhAZX-Y-PynPVyXL37lwbj2dvSNoSOrk6Dmf2Z7euw-RHxt8T7l49e0t6lf-HB74AEOCJY--8Ew964gY&s=10",
+    "nome_da_raca": "Chartreux",
+    "descricao": "Uma raça francesa antiga, conhecida por sua pelagem espessa e densa de cor azul (cinza) e seus olhos cor de cobre ou ouro. É um gato robusto, silencioso e afetuoso, com uma reputação histórica de ser criado por monges cartuxos.",
+    "tempo_de_vida": "12 a 15 anos",
+    "link_oficial": "https://cfa.org/chartreux/",
+    "tags": [
+      "francês",
+      "azul",
+      "antiga",
+      "silencioso",
+      "robusto"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXIxTxE2vskFsmmYm5qKzBJROE9eL6lelYRVeQN8gQO2nLsMmQZxc9AWfIV-sjho15ZfJb1FRUxUwffbSpMxxgoowtSjNax7VxunAj6w&s=10",
+    "nome_da_raca": "Cornish Rex",
+    "descricao": "Originário da Cornualha, Inglaterra. Possui uma pelagem extremamente curta e ondulada que se assemelha a veludo ou camurça, devido a uma mutação genética. São esguios, atléticos, muito ativos e adoram interagir e buscar objetos.",
+    "tempo_de_vida": "11 a 15 anos",
+    "link_oficial": "https://cfa.org/cornish-rex/",
+    "tags": [
+      "pelo ondulado",
+      "atlético",
+      "inglês",
+      "hipoalergênico (relativo)",
+      "mutação"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKat1p-jzZaEDoy0LLxY0KKKGq1MYWKPQdxwsPG2IpRGRyn-FskgpEeyW9KBAz5LpycXCU5-jQ5_Cvay6tdeo0o7WHSeLA3sIuUuQhaQ&s=10",
+    "nome_da_raca": "Savannah",
+    "descricao": "Um híbrido de gato doméstico e Serval africano. É uma das raças mais altas e tem orelhas grandes e redondas e pelagem manchada. É altamente energético, leal e, dependendo da geração (F1, F2), pode reter traços mais selvagens.",
+    "tempo_de_vida": "12 a 20 anos",
+    "link_oficial": "https://cfa.org/savannah/",
+    "tags": [
+      "híbrida",
+      "exótica",
+      "alta",
+      "enérgico",
+      "manchado"
+    ]
+  },
+  {
+    "url_imagem": "https://www.purina.pt/sites/default/files/2021-02/CAT%20HERO_0014_Ocicat.jpg",
+    "nome_da_raca": "Ocicat",
+    "descricao": "Raça que se parece com um gato selvagem (ocelot), mas é puramente doméstica, resultado de cruzamentos entre Abissínio, Siamês e American Shorthair. Possui um corpo musculoso e pelagem curta e manchada. São sociais, curiosos e fáceis de treinar.",
+    "tempo_de_vida": "10 a 15 anos",
+    "link_oficial": "https://cfa.org/ocicat/",
+    "tags": [
+      "pelo curto",
+      "manchado",
+      "doméstico",
+      "atlético",
+      "sociável"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHBWbBtgeiJGQtlVZBh6o9_POIG-xa-jCkKbzG7dEhFq1956xm4FWE1k8J9EeyziKbX79bmbUpWUKZZ6MZLLxx6ryiU_rUE1g7Ou15HA&s=10",
+    "nome_da_raca": "Singapura",
+    "descricao": "Considerado o menor gato doméstico do mundo, originário de Singapura. Possui olhos grandes, corpo miúdo e pelagem curta na cor sépia agouti. São gatos brincalhões, extrovertidos e muito curiosos, mas silenciosos.",
+    "tempo_de_vida": "11 a 15 anos",
+    "link_oficial": "https://cfa.org/singapura/",
+    "tags": [
+      "menor raça",
+      "pelo curto",
+      "asiático",
+      "raro",
+      "curioso"
+    ]
+  },
+  {
+    "url_imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShFpwmnXiyVrnAt4NQxEEg4jIQUbyMvAxj9JJ2gFIr7Ln7M_HWkj1nipLB-p1QePU89UKo8FmklMzJij5fCRRgJExWtl_ab38tg1ehobk&s=10",
+    "nome_da_raca": "Turkish Angora",
+    "descricao": "Uma raça natural e antiga originária da Turquia, sendo uma das primeiras raças de pelo longo na Europa. É elegante, esguio e tem uma cauda exuberante. São gatos inteligentes, ativos e que gostam de 'conversar' com seus donos.",
+    "tempo_de_vida": "12 a 18 anos",
+    "link_oficial": "https://cfa.org/turkish-angora/",
+    "tags": [
+      "pelo longo",
+      "antiga",
+      "turco",
+      "ativo",
+      "elegante"
+    ]
+  },
+  {
+    "url_imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/RoyalNefertt_Serket_of_AchetAton.jpg/1200px-RoyalNefertt_Serket_of_AchetAton.jpg",
+    "nome_da_raca": "Egyptian Mau",
+    "descricao": "A única raça naturalmente manchada entre os gatos domésticos. Originária do Egito, é considerada uma raça ancestral. Possui um corpo atlético e uma \"linha de rímel\" distinta que desce dos olhos. São sensíveis ao ambiente e muito rápidos.",
+    "tempo_de_vida": "12 a 15 anos",
+    "link_oficial": "https://cfa.org/egyptian-mau/",
+    "tags": [
+      "manchado natural",
+      "atlético",
+      "antiga",
+      "egípcio",
+      "sensível"
+    ]
+  }
+]
